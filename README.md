@@ -22,5 +22,5 @@ Siga o passo a passo do quadro de atividades (Trello) do projeto prático dessa 
 * **Docker e Docker Compose**: Para a tarefa de Banco de Dados.
 
 ## Dataset prevenção de fraudes
-Na pasta zenon-fraud-detector deve haver o dataset que pode ser baixado no seguinte link:
+Na pasta zenon-fraud-detector/data deve haver o dataset que pode ser baixado no seguinte link:
 [Dataset](https://www.kaggle.com/datasets/ealaxi/paysim1)
