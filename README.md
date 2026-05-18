@@ -20,3 +20,7 @@ Siga o passo a passo do quadro de atividades (Trello) do projeto prático dessa 
 * **Java JDK**: 25 (LTS).
 * **IDE**: IntelliJ IDEA ou Eclipse.
 * **Docker e Docker Compose**: Para a tarefa de Banco de Dados.
+
+## Dataset prevenção de fraudes
+Na pasta zenon-fraud-detector deve haver o dataset que pode ser baixado no seguinte link:
+[Dataset](https://www.kaggle.com/datasets/ealaxi/paysim1)
