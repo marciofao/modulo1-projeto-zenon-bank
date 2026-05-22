@@ -75,7 +75,7 @@ public class TransactionIngestor {
         } catch (Exception e) {
             System.err.println("Erro ao ler linha: " + line + " | "+ e);
             // e.printStackTrace();
-            return null;
+            return Optional.empty();
         }
     }
 }
